@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A calm, colorful space to pause, listen, and unwind.">
+  <title>ASMR | Digvijay Lakshetty</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="asmr-page">
+  <header class="site-header">
+    <a class="brand" href="index.html">Digvijay Lakshetty<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="study.html">Study</a>
+      <a class="active" aria-current="page" href="asmr.html">ASMR</a>
+    </nav>
+  </header>
+
+  <main class="asmr-main">
+    <section class="asmr-intro">
+      <p class="eyebrow">A MOMENT TO UNWIND</p>
+      <h1>Pause. Breathe.<br><span>Let it glow.</span></h1>
+      <p>Choose what falls, then click anywhere in the space to send a colorful burst from that point. Take your time—there’s nowhere else you need to be.</p>
+    </section>
+
+    <section class="asmr-music" aria-labelledby="music-heading">
+      <div>
+        <p class="eyebrow">FAST, ORIGINAL METAL-STYLE RIFF</p>
+        <h2 id="music-heading">Switch on heavy rock</h2>
+        <p id="music-status" aria-live="polite">Music is off. Press play whenever you’re ready.</p>
+      </div>
+      <div class="music-actions">
+        <button class="button button-primary" id="music-toggle" type="button">Play heavy rock</button>
+        <label class="music-volume" for="music-volume">
+          <span>Music + effects <output id="music-volume-value" for="music-volume">55%</output> <span class="volume-cap">(capped)</span></span>
+          <input id="music-volume" type="range" min="0" max="65" value="55">
+        </label>
+      </div>
+    </section>
+
+    <section class="falling-controls" aria-label="Customize the falling items">
+      <fieldset class="item-picker">
+        <legend>What should fall? <span>Choose one or more</span></legend>
+        <div class="item-options">
+          <label class="item-choice"><input type="checkbox" value="ball" checked><span class="item-emoji" aria-hidden="true">🪩</span><span>Disco balls</span></label>
+          <label class="item-choice"><input type="checkbox" value="banana"><span class="item-emoji" aria-hidden="true">🍌</span><span>Bananas</span></label>
+          <label class="item-choice"><input type="checkbox" value="orange"><span class="item-emoji" aria-hidden="true">🍊</span><span>Oranges</span></label>
+          <label class="item-choice"><input type="checkbox" value="apple"><span class="item-emoji" aria-hidden="true">🍎</span><span>Apples</span></label>
+          <label class="item-choice"><input type="checkbox" value="watermelon"><span class="item-emoji" aria-hidden="true">🍉</span><span>Watermelons</span></label>
+          <label class="item-choice"><input type="checkbox" value="grapes"><span class="item-emoji" aria-hidden="true">🍇</span><span>Grapes</span></label>
+          <label class="item-choice"><input type="checkbox" value="coconut"><span class="item-emoji" aria-hidden="true">🥥</span><span>Coconuts</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="mode-picker">
+        <legend>Choose a mode</legend>
+        <label><input type="radio" name="fall-mode" value="pile" checked> Pile &amp; pop</label>
+        <label><input type="radio" name="fall-mode" value="slice"> Spike slice</label>
+      </fieldset>
+    </section>
+
+    <section class="asmr-experience" aria-label="Interactive disco ball space">
+      <button class="disco-stage" id="disco-stage" type="button" aria-label="Click or press Enter to drop the selected items">
+        <span class="stage-glow" aria-hidden="true"></span>
+        <span class="stage-hint" id="stage-hint" aria-hidden="true">Click anywhere to burst items from that point</span>
+        <span class="stage-subhint" aria-hidden="true">a little light, a little pause</span>
+        <span class="landing-platform" aria-hidden="true"></span>
+        <span class="spike-bed" id="spike-bed" aria-hidden="true"></span>
+      </button>
+      <p class="stage-count" id="stage-count" aria-live="polite">0 items on the platform</p>
+      <p class="stage-status" id="stage-status" aria-live="polite">Click the space to drop your chosen items.</p>
+      <p class="asmr-footer-note">Use headphones at a comfortable volume, or enjoy the colors in silence.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>A space to pause and recharge.</span>
+    <span>Take a slow breath.</span>
+  </footer>
+  <script src="asmr.js"></script>
+</body>
+</html>

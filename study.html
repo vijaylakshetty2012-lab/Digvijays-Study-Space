@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal study space for Digvijay Lakshetty.">
+  <title>Study Space | Digvijay Lakshetty</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Digvijay Lakshetty<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a class="active" aria-current="page" href="study.html">Study</a>
+      <a href="asmr.html">ASMR</a>
+    </nav>
+  </header>
+
+  <main class="study-main">
+    <section class="page-heading study-heading">
+      <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+      <h1>Your <span>study space.</span></h1>
+    </section>
+
+    <div class="study-grid">
+      <section class="content-card study-card timer-card" aria-labelledby="timer-heading">
+        <p class="eyebrow">FOCUS TIME</p>
+        <h2 id="timer-heading">Study timer</h2>
+        <output class="timer-display" id="timer-display" role="timer" aria-label="Time remaining">25:00</output>
+        <div class="timer-settings">
+          <label for="timer-minutes">Focus length</label>
+          <div class="duration-control">
+            <input id="timer-minutes" type="number" min="1" max="180" value="25">
+            <span>minutes</span>
+          </div>
+        </div>
+        <div class="timer-actions">
+          <button class="button button-primary" id="timer-start" type="button">Start</button>
+          <button class="button button-secondary" id="timer-reset" type="button">Reset</button>
+        </div>
+        <p class="study-status" id="timer-status" aria-live="polite">Ready when you are.</p>
+      </section>
+
+      <section class="content-card study-card todo-card" aria-labelledby="todo-heading">
+        <p class="eyebrow">ONE STEP AT A TIME</p>
+        <h2 id="todo-heading">Study to-do list</h2>
+        <form class="todo-form" id="todo-form">
+          <label class="visually-hidden" for="todo-input">Add a study task</label>
+          <input id="todo-input" type="text" placeholder="Add a study task..." required>
+          <button class="button button-primary" type="submit">Add</button>
+        </form>
+        <ul class="todo-list" id="todo-list" aria-label="Study tasks"></ul>
+        <p class="study-status" id="todo-empty">Your tasks will show up here.</p>
+      </section>
+
+      <section class="content-card study-card notes-card" aria-labelledby="notes-heading">
+        <div class="notebook-heading">
+          <div>
+            <p class="eyebrow">THINK IT THROUGH</p>
+            <h2 id="notes-heading">Study notes</h2>
+          </div>
+          <p class="notebook-hint">One page at a time. Your notes save as you write.</p>
+        </div>
+        <div class="notebook-sheet" id="notebook-sheet">
+          <label class="visually-hidden" for="study-notes">Write on this notebook page</label>
+          <textarea id="study-notes" rows="12" placeholder="Start writing your notes here..."></textarea>
+        </div>
+        <div class="notebook-controls">
+          <button class="button button-secondary" id="notes-previous" type="button" aria-label="Go to previous note page">← Previous</button>
+          <span id="notes-page-label" aria-live="polite">Page 1 of 1</span>
+          <button class="button button-primary" id="notes-next" type="button" aria-label="Go to next note page">Next →</button>
+        </div>
+        <p class="study-status" id="notes-status" aria-live="polite">Notes save in this browser as you type.</p>
+      </section>
+    </div>
+    <p class="privacy-note" id="storage-status">Your study list and notes are saved only in this browser on this device.</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Digvijay Lakshetty</span>
+    <span>Made with care.</span>
+  </footer>
+  <script src="study.js"></script>
+</body>
+</html>

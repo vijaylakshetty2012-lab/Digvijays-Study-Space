@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects and past work by Digvijay Lakshetty.">
+  <title>Work | Digvijay Lakshetty</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Digvijay Lakshetty<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" aria-current="page" href="work.html">Work</a>
+      <a href="study.html">Study</a>
+      <a href="asmr.html">ASMR</a>
+    </nav>
+  </header>
+
+  <main class="work-main">
+    <section class="page-heading work-heading">
+      <p class="eyebrow">PROJECTS &amp; EXPERIENCES</p>
+      <h1>My <span>work.</span></h1>
+      <p>Use a page for each project or experience. Your writing is saved in this browser.</p>
+    </section>
+
+    <section class="workbook" aria-label="Project and work pages">
+      <div class="workbook-topbar">
+        <p id="work-page-label" aria-live="polite">Page 1 of 1</p>
+        <div class="workbook-navigation">
+          <button class="button button-secondary" id="work-previous" type="button" aria-label="Go to previous work page">← Previous</button>
+          <button class="button button-secondary" id="work-next" type="button" aria-label="Go to next work page">Next →</button>
+        </div>
+      </div>
+
+      <div class="work-paper" id="work-paper">
+        <label class="visually-hidden" for="project-title">Project or experience title</label>
+        <input class="work-title-input" id="project-title" type="text" placeholder="Project or experience title">
+        <label class="visually-hidden" for="project-notes">Write about this project or experience</label>
+        <textarea class="work-notes-input" id="project-notes" rows="14" placeholder="Write about your project, experience, or ideas..."></textarea>
+      </div>
+
+      <section class="work-attachments" aria-labelledby="attachments-heading">
+        <div class="attachment-heading">
+          <div>
+            <p class="eyebrow">KEEP RELATED FILES TOGETHER</p>
+            <h2 id="attachments-heading">Attachments</h2>
+          </div>
+          <button class="button button-primary" id="choose-files" type="button">Add files</button>
+          <input class="visually-hidden" id="project-files" type="file" multiple>
+        </div>
+        <div class="attachment-dropzone" id="attachment-dropzone" tabindex="0">
+          Choose files, drag them here, or paste copied files while this area is focused.
+        </div>
+        <p class="attachment-status" id="attachment-status" aria-live="polite">Files are saved in this browser on this device.</p>
+        <ul class="attachment-list" id="attachment-list"></ul>
+      </section>
+
+      <div class="workbook-bottom">
+        <p class="work-save-status" id="work-save-status" aria-live="polite">Page text saves in this browser on this device.</p>
+        <button class="button button-primary" id="add-work-page" type="button">Add a new page <span aria-hidden="true">+</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Digvijay Lakshetty</span>
+    <span>Made with care.</span>
+  </footer>
+  <script src="work.js"></script>
+</body>
+</html>

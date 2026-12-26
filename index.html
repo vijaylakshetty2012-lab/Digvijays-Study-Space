@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A daily dashboard with an encouraging quote and editable goals.">
+  <title>My Space | Daily Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">My space<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a class="active" aria-current="page" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="study.html">Study</a>
+      <a href="asmr.html">ASMR</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="home-heading">
+      <p class="eyebrow">YOUR DAILY DASHBOARD</p>
+      <h1>A little progress<br><span>every day.</span></h1>
+    </section>
+
+    <section class="quote-card" aria-labelledby="quote-heading">
+      <p class="eyebrow" id="quote-heading">A THOUGHT FOR TODAY</p>
+      <blockquote id="daily-quote"></blockquote>
+      <p class="quote-date" id="quote-date"></p>
+    </section>
+
+    <section class="goals-section short-goals" aria-labelledby="short-goals-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SMALL STEPS, STEADY PROGRESS</p>
+          <h2 id="short-goals-heading">Short-term goals</h2>
+        </div>
+        <p>Edit these whenever your priorities change.</p>
+      </div>
+      <div class="short-goal-list">
+        <div class="goal-row">
+          <span class="goal-number" aria-hidden="true">01</span>
+          <label class="visually-hidden" for="short-goal-1">Short-term goal 1</label>
+          <input id="short-goal-1" class="goal-input" type="text">
+        </div>
+        <div class="goal-row">
+          <span class="goal-number" aria-hidden="true">02</span>
+          <label class="visually-hidden" for="short-goal-2">Short-term goal 2</label>
+          <input id="short-goal-2" class="goal-input" type="text">
+        </div>
+        <div class="goal-row">
+          <span class="goal-number" aria-hidden="true">03</span>
+          <label class="visually-hidden" for="short-goal-3">Short-term goal 3</label>
+          <input id="short-goal-3" class="goal-input" type="text">
+        </div>
+      </div>
+    </section>
+
+    <section class="goals-section long-goal" aria-labelledby="long-goal-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">KEEP YOUR EYES ON WHAT MATTERS</p>
+          <h2 id="long-goal-heading">Long-term goal</h2>
+        </div>
+      </div>
+      <label class="visually-hidden" for="long-goal-input">Write your long-term goal</label>
+      <textarea id="long-goal-input" rows="5" placeholder="What would you like to work towards over time?"></textarea>
+    </section>
+
+    <p class="goal-save-status" id="goal-save-status" aria-live="polite">Your goals save in this browser on this device.</p>
+  </main>
+
+  <footer class="site-footer">
+    <span>A space to learn and grow.</span>
+    <span>Made with care.</span>
+  </footer>
+  <script src="home.js"></script>
+</body>
+</html>
