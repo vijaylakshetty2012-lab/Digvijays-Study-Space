@@ -56,6 +56,38 @@
         <p class="study-status" id="todo-empty">Your tasks will show up here.</p>
       </section>
 
+      <section class="content-card study-card wheel-card" aria-labelledby="wheel-heading">
+        <div class="wheel-heading">
+          <div>
+            <p class="eyebrow">LET FATE PICK</p>
+            <h2 id="wheel-heading">Study spin wheel</h2>
+          </div>
+          <p class="wheel-intro">Add your own choices, then spin to decide what to do next.</p>
+        </div>
+        <div class="wheel-layout">
+          <div class="wheel-stage" id="wheel-stage">
+            <div class="wheel-pointer" aria-hidden="true"></div>
+            <canvas id="study-wheel" width="440" height="440" role="img" aria-label="Study activity wheel"></canvas>
+            <div class="wheel-confetti" id="wheel-confetti" aria-hidden="true"></div>
+            <button class="button button-primary wheel-spin" id="wheel-spin" type="button">Spin the wheel</button>
+            <p class="wheel-result" id="wheel-result" aria-live="polite">Spin the wheel to pick a study activity!</p>
+          </div>
+          <div class="wheel-options">
+            <div class="wheel-options-heading">
+              <h3>Wheel parts</h3>
+              <p>Edit the labels and colors, or add your own.</p>
+            </div>
+            <ul class="wheel-options-list" id="wheel-options-list" aria-label="Editable wheel parts"></ul>
+            <form class="wheel-add-form" id="wheel-add-form">
+              <label class="visually-hidden" for="wheel-add-input">Add a wheel part</label>
+              <input id="wheel-add-input" type="text" maxlength="48" placeholder="Add a choice..." required>
+              <button class="button button-primary wheel-add-button" id="wheel-add-button" type="submit">Add part</button>
+            </form>
+            <p class="study-status wheel-options-status" id="wheel-options-status" aria-live="polite">Keep at least two parts on the wheel.</p>
+          </div>
+        </div>
+      </section>
+
       <section class="content-card study-card notes-card" aria-labelledby="notes-heading">
         <div class="notebook-heading">
           <div>
@@ -64,9 +96,29 @@
           </div>
           <p class="notebook-hint">One page at a time. Your notes save as you write.</p>
         </div>
+        <div class="notes-toolbar" role="toolbar" aria-label="Note formatting">
+          <button class="button button-secondary" type="button" data-note-command="bold" aria-label="Bold selected text">Bold</button>
+          <button class="button button-secondary" type="button" data-note-command="underline" aria-label="Underline selected text">Underline</button>
+          <label class="notes-format-control">
+            <span>Font size</span>
+            <select id="notes-font-size" aria-label="Font size for selected text">
+              <option value="">Choose size</option>
+              <option value="12px">12</option>
+              <option value="14px">14</option>
+              <option value="16px">16</option>
+              <option value="18px">18</option>
+              <option value="24px">24</option>
+              <option value="32px">32</option>
+            </select>
+          </label>
+          <label class="notes-format-control notes-color-control">
+            <span>Highlight</span>
+            <input id="notes-highlight-color" type="color" value="#fff176" aria-label="Highlight selected text with this color">
+          </label>
+        </div>
         <div class="notebook-sheet" id="notebook-sheet">
-          <label class="visually-hidden" for="study-notes">Write on this notebook page</label>
-          <textarea id="study-notes" rows="12" placeholder="Start writing your notes here..."></textarea>
+          <span class="visually-hidden" id="study-notes-label">Write on this notebook page</span>
+          <div id="study-notes" class="notes-editor" contenteditable="true" role="textbox" aria-multiline="true" aria-labelledby="study-notes-label" data-placeholder="Start writing your notes here..." spellcheck="true"></div>
         </div>
         <div class="notebook-controls">
           <button class="button button-secondary" id="notes-previous" type="button" aria-label="Go to previous note page">← Previous</button>
